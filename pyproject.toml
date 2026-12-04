@@ -1,2 +1,10 @@
+[project]
+dependencies = [
+    "Django",
+    "Pillow",
+    "dj-database-url",
+    "psycopg[binary]"
+]
+
 [tool.vercel.scripts]
 build = 'DATABASE_URL="$DATABASE_URL_UNPOOLED" python manage.py migrate --noinput'
