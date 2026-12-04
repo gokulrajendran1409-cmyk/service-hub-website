@@ -23,7 +23,10 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # See https://docs.djangoproject.com/en/6.1/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = 'django-insecure-(15401m$zjytm741u^)@&o-k%=sc5$u5)ls2&d6w&70zke_6)y'
+# SECRET_KEY = 'django-insecure-(15401m$zjytm741u^)@&o-k%=sc5$u5)ls2&d6w&70zke_6)y'
+CSRF_TRUSTED_ORIGINS = [
+    "https://*.vercel.app",
+]
 
 # SECURITY WARNING: don't run with debug turned on in production!
 # DEBUG = True
